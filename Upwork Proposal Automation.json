@@ -6,9 +6,7 @@
         "pollTimes": {
           "item": [
             {
-              "mode": "everyX",
-              "value": 1,
-              "unit": "minutes"
+              "mode": "everyMinute"
             }
           ]
         },
@@ -79,7 +77,6 @@
       "id": "025e06a3-145a-4bcd-aa36-3685da0fa837",
       "alwaysOutputData": true,
       "credentials": {}
-      
     },
     {
       "parameters": {
@@ -609,7 +606,7 @@
     "binaryMode": "separate",
     "availableInMCP": false
   },
-  "versionId": "2bd990d0-6619-46e7-b343-7f2022c261d3",
+  "versionId": "c7a7c070-64d1-4c9a-949d-fe9e11060221",
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": "19d43a8cad94d007140e13e21de07af2d4119a87745d1049407d721b4880fabd"
