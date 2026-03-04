@@ -12,7 +12,7 @@
             }
           ]
         },
-        "feedUrl": "https://www.vollna.com/rss/NHMbWveLcfyAtFXkTKc4"
+        "feedUrl": "YOUR_RSS_FEED_URL_HERE"
       },
       "name": "RSS Feed - n8n & Automation",
       "type": "n8n-nodes-base.rssFeedReadTrigger",
@@ -54,17 +54,17 @@
         "operation": "search",
         "base": {
           "__rl": true,
-          "value": "appSiHdBYAYd3aE6c",
+          "value": "YOUR_AIRTABLE_BASE_ID",
           "mode": "list",
           "cachedResultName": "Leads CRM",
-          "cachedResultUrl": "https://airtable.com/appSiHdBYAYd3aE6c"
+          "cachedResultUrl": ""
         },
         "table": {
           "__rl": true,
-          "value": "tblsdovuW5uYeOPI7",
+          "value": "YOUR_AIRTABLE_TABLE_ID",
           "mode": "list",
           "cachedResultName": "Job Title,Job URL,Posted At,Bud",
-          "cachedResultUrl": "https://airtable.com/appSiHdBYAYd3aE6c/tblsdovuW5uYeOPI7"
+          "cachedResultUrl": ""
         },
         "filterByFormula": "={Job ID}=\"{{ $json.jobId }}\"",
         "options": {}
@@ -78,12 +78,8 @@
       ],
       "id": "025e06a3-145a-4bcd-aa36-3685da0fa837",
       "alwaysOutputData": true,
-      "credentials": {
-        "airtableTokenApi": {
-          "id": "oKMf6gTUbUzbr2Oh",
-          "name": "Airtable Personal Access Token account"
-        }
-      }
+      "credentials": {}
+      
     },
     {
       "parameters": {
@@ -137,17 +133,17 @@
         "operation": "create",
         "base": {
           "__rl": true,
-          "value": "appSiHdBYAYd3aE6c",
+          "value": "YOUR_AIRTABLE_BASE_ID",
           "mode": "list",
           "cachedResultName": "Leads CRM",
-          "cachedResultUrl": "https://airtable.com/appSiHdBYAYd3aE6c"
+          "cachedResultUrl": ""
         },
         "table": {
           "__rl": true,
-          "value": "tblsdovuW5uYeOPI7",
+          "value": "YOUR_AIRTABLE_TABLE_ID",
           "mode": "list",
           "cachedResultName": "Upwork_jobs",
-          "cachedResultUrl": "https://airtable.com/appSiHdBYAYd3aE6c/tblsdovuW5uYeOPI7"
+          "cachedResultUrl": ""
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -335,12 +331,7 @@
         368
       ],
       "id": "6b312ebe-d35e-4a33-8539-dbbac20c385f",
-      "credentials": {
-        "airtableTokenApi": {
-          "id": "oKMf6gTUbUzbr2Oh",
-          "name": "Airtable Personal Access Token account"
-        }
-      }
+      "credentials": {}
     },
     {
       "parameters": {
@@ -408,9 +399,9 @@
         "select": "channel",
         "channelId": {
           "__rl": true,
-          "value": "C0AAQ577YRY",
+          "value": "YOUR_SLACK_CHANNEL_ID",
           "mode": "list",
-          "cachedResultName": "all-automate-with-vivek"
+          "cachedResultName": "channel-name"
         },
         "text": "={{ $json.slackMessage }}",
         "otherOptions": {}
@@ -423,13 +414,8 @@
       ],
       "id": "681dbc69-3f64-405c-9712-6000c11c6182",
       "name": "Slack Notification",
-      "webhookId": "be48aa36-9767-4749-9793-4755d3e099a8",
-      "credentials": {
-        "slackApi": {
-          "id": "I0O3zV4ZusMVABBn",
-          "name": "Slack account"
-        }
-      }
+      "webhookId": "",
+      "credentials": {}
     },
     {
       "parameters": {
@@ -463,12 +449,7 @@
       ],
       "id": "a6194683-c7cb-4180-b108-819d43d56d66",
       "name": "AI: Generate Proposal",
-      "credentials": {
-        "openAiApi": {
-          "id": "HrYyG7UPHipErxvy",
-          "name": "OpenAi account"
-        }
-      }
+      "credentials": {}
     },
     {
       "parameters": {
